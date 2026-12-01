@@ -74,10 +74,7 @@ Start Ollama (`ollama serve`) and pull the model (`ollama pull llama3.2`) first.
 - **UI** (`GET /ui`, `app/ui.py`): a minimal page that submits requests, shows evidence and status, approves the exact displayed proposal and shows the receipt, using only the documented API and the same bearer token.
 - **Trace** (`app/db.py`): per-run ordered events with retrieval IDs/versions, model attempt counts and usage, validated tool arguments and statuses, validation decisions, approval identity/role, external key and receipt. No tokens, DB URLs, keys or chain-of-thought are stored.
 
-## HELP automation
-
-Typing **HELP** in the agent session runs `HELP.ps1` (or `make help`) and then reports what passed, what failed and what remains. In fixture mode the evaluation is written to `results/dev-fixture.jsonl` and labelled as a systems test, never as an AI result. See `HELP.md`.
-
+ 
 ## Layout
 
 `app/` application code, `tests/` production-function tests, `kit/` unchanged supplied fixtures, `docs/` drill and Docker notes, `scripts/local_verify.py` (host verifier), `scripts/failure_drill.ps1` (container replay), `scripts/diagnostics/` (labelled one-off probes), `EVAL.md`, `DESIGN.md`, `AI_USAGE.md`, `results/README.md` (artifact inventory).
