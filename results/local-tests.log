@@ -1,0 +1,12 @@
+$ C:\Python312\python.exe -m unittest discover -s tests -p test_validation.py -v
+test_authoritative_tool_result_pins_route_and_status (test_validation.ValidationTests.test_authoritative_tool_result_pins_route_and_status) ... ok
+test_extract_json_and_hashes_are_canonical (test_validation.ValidationTests.test_extract_json_and_hashes_are_canonical) ... ok
+test_paid_requires_no_action_missing_requires_human (test_validation.ValidationTests.test_paid_requires_no_action_missing_requires_human) ... ok
+test_result_pins_grounded_held_and_replaces_bad_citation (test_validation.ValidationTests.test_result_pins_grounded_held_and_replaces_bad_citation) ... ok
+test_tool_rejects_unknown_name_extra_args_and_mismatch (test_validation.ValidationTests.test_tool_rejects_unknown_name_extra_args_and_mismatch) ... ok
+test_types_are_not_coerced_and_unknown_keys_ignored (test_validation.ValidationTests.test_types_are_not_coerced_and_unknown_keys_ignored) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.006s
+
+OK

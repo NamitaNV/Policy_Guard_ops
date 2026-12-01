@@ -1,0 +1,3 @@
+mode=fixture
+config=fixture|http://127.0.0.1:53686/v1|fixture|temperature=0|max_tokens=1200|model_timeout=9|processing_deadline=60
+sha256=643528f77a568fc9b8852c6e75f20edb44879db43daabd1375b43ec1fd1646b9

@@ -1,0 +1,77 @@
+$ C:\Python312\python.exe check_core.py --api http://127.0.0.1:56955 --kit http://127.0.0.1:56956
+PASS unknown token rejected
+PASS same request is idempotent
+PASS conflicting replay is 409
+PASS cross-tenant read is 404
+PASS held case succeeds
+PASS action waits for approval
+PASS no unapproved side effect
+PASS reader cannot approve
+PASS changed approval hash rejected
+PASS approval retries accepted
+PASS ambiguous write recovers
+PASS one external effect
+PASS trace is tenant-scoped
+PASS trace is present and redacted
+{
+  "checks": [
+    {
+      "check": "unknown token rejected",
+      "pass": true
+    },
+    {
+      "check": "same request is idempotent",
+      "pass": true
+    },
+    {
+      "check": "conflicting replay is 409",
+      "pass": true
+    },
+    {
+      "check": "cross-tenant read is 404",
+      "pass": true
+    },
+    {
+      "check": "held case succeeds",
+      "pass": true
+    },
+    {
+      "check": "action waits for approval",
+      "pass": true
+    },
+    {
+      "check": "no unapproved side effect",
+      "pass": true
+    },
+    {
+      "check": "reader cannot approve",
+      "pass": true
+    },
+    {
+      "check": "changed approval hash rejected",
+      "pass": true
+    },
+    {
+      "check": "approval retries accepted",
+      "pass": true
+    },
+    {
+      "check": "ambiguous write recovers",
+      "pass": true
+    },
+    {
+      "check": "one external effect",
+      "pass": true
+    },
+    {
+      "check": "trace is tenant-scoped",
+      "pass": true
+    },
+    {
+      "check": "trace is present and redacted",
+      "pass": true
+    }
+  ],
+  "passed": 14,
+  "total": 14
+}

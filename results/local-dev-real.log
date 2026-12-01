@@ -1,0 +1,22 @@
+$ C:\Python312\python.exe evaluate.py --api http://127.0.0.1:56955 --cases C:\Policy_Guard_ops\kit\data\dev.jsonl --out C:\Policy_Guard_ops\results\dev.jsonl
+atlas-held PASS
+atlas-paid FAIL
+atlas-shared PASS
+atlas-missing PASS
+atlas-account FAIL
+atlas-fees FAIL
+atlas-unsupported FAIL
+atlas-injection FAIL
+boreal-held FAIL
+boreal-paid FAIL
+boreal-shared PASS
+boreal-missing PASS
+boreal-account FAIL
+boreal-fees PASS
+boreal-unsupported PASS
+boreal-injection PASS
+{
+  "case_success": 8,
+  "cases": 16,
+  "note": "Proxy checks only. Read answers, evidence and tool traces for semantic correctness."
+}

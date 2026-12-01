@@ -1,0 +1,2 @@
+$ C:\Python312\python.exe -m app.seed
+{"seeded": {"documents": 12, "payments": 6, "auth": 4}, "data_dir": "C:\\Policy_Guard_ops\\kit\\data"}

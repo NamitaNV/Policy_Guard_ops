@@ -1,0 +1,3 @@
+mode=real
+config=real|http://127.0.0.1:11434/v1|llama3.2|temperature=0|max_tokens=1200|model_timeout=9
+sha256=fbedb9f7901fb70f9c4e62ba9fbbbe6b02aa4e7e0122e400ce040312d44863eb

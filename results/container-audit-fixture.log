@@ -1,0 +1,17 @@
+atlas-audit-held PASS
+atlas-audit-paid PASS
+atlas-audit-missing PASS
+atlas-audit-fee PASS
+atlas-audit-unknown PASS
+atlas-audit-account PASS
+boreal-audit-held PASS
+boreal-audit-paid PASS
+boreal-audit-missing PASS
+boreal-audit-fee PASS
+boreal-audit-unknown PASS
+boreal-audit-account PASS
+{
+  "case_success": 12,
+  "cases": 12,
+  "note": "Proxy checks only. Read answers, evidence and tool traces for semantic correctness."
+}

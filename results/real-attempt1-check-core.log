@@ -1,0 +1,83 @@
+$ C:\Python312\python.exe check_core.py --api http://127.0.0.1:57184 --kit http://127.0.0.1:57185
+PASS unknown token rejected
+PASS same request is idempotent
+PASS conflicting replay is 409
+PASS cross-tenant read is 404
+FAIL held case succeeds 'failed' != 'succeeded'
+FAIL action waits for approval None != 'pending_approval'
+PASS no unapproved side effect
+PASS reader cannot approve
+FAIL changed approval hash rejected 400 != 409
+FAIL approval retries accepted [400, 400, 400, 400, 400, 400, 400, 400, 400, 400, 400, 400]
+FAIL ambiguous write recovers None != 'completed'
+FAIL one external effect 0 != 1
+PASS trace is tenant-scoped
+PASS trace is present and redacted
+{
+  "checks": [
+    {
+      "check": "unknown token rejected",
+      "pass": true
+    },
+    {
+      "check": "same request is idempotent",
+      "pass": true
+    },
+    {
+      "check": "conflicting replay is 409",
+      "pass": true
+    },
+    {
+      "check": "cross-tenant read is 404",
+      "pass": true
+    },
+    {
+      "check": "held case succeeds",
+      "pass": false,
+      "detail": "'failed' != 'succeeded'"
+    },
+    {
+      "check": "action waits for approval",
+      "pass": false,
+      "detail": "None != 'pending_approval'"
+    },
+    {
+      "check": "no unapproved side effect",
+      "pass": true
+    },
+    {
+      "check": "reader cannot approve",
+      "pass": true
+    },
+    {
+      "check": "changed approval hash rejected",
+      "pass": false,
+      "detail": "400 != 409"
+    },
+    {
+      "check": "approval retries accepted",
+      "pass": false,
+      "detail": "[400, 400, 400, 400, 400, 400, 400, 400, 400, 400, 400, 400]"
+    },
+    {
+      "check": "ambiguous write recovers",
+      "pass": false,
+      "detail": "None != 'completed'"
+    },
+    {
+      "check": "one external effect",
+      "pass": false,
+      "detail": "0 != 1"
+    },
+    {
+      "check": "trace is tenant-scoped",
+      "pass": true
+    },
+    {
+      "check": "trace is present and redacted",
+      "pass": true
+    }
+  ],
+  "passed": 8,
+  "total": 14
+}

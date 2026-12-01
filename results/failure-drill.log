@@ -1,0 +1,40 @@
+== submit held payment ==
+run=r_f15c8ca3fbf342d584f26364d1fb8d95 status=queued
+== wait for proposal ==
+action=a_928768d4ed8a4c3297bb5c76f8f3518f hash=2ecb2176af9beeed15f2c124578d0c563af950cfeacce86eb38b82f3779a4d20
+== approve ==
+approval status=approved
+== arm lost-response fault and kill worker ==
+ Container policy_guard_ops-worker-1 Killing 
+ Container policy_guard_ops-worker-1 Killed 
+ Container policy_guard_ops-kit-1 Running 
+ Container policy_guard_ops-db-1 Running 
+ Container policy_guard_ops-kit-1 Waiting 
+ Container policy_guard_ops-db-1 Waiting 
+ Container policy_guard_ops-kit-1 Healthy 
+ Container policy_guard_ops-db-1 Healthy 
+ Container policy_guard_ops-worker-1 Starting 
+ Container policy_guard_ops-worker-1 Started 
+== wait for recovery ==
+final action status=completed
+receipt=followup_ddb5e92d756149c58986b69cd3b0a203
+external effects=1
+
+sequence type               
+-------- ----               
+       1 request_accepted   
+       2 processing_started 
+       3 evidence_retrieved 
+       4 model_attempt      
+       5 tool_call_validated
+       6 tool_result        
+       7 model_attempt      
+       8 result_committed   
+       9 action_proposed    
+      10 approval_committed 
+      11 execution_started  
+      12 reconcile_attempt  
+      13 execution_completed
+
+
+DRILL PASS: one effect, action completed after worker crash
